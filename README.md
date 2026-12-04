@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:4f46e5&height=140&text=Ebenezer%20Ogidiolu&fontSize=40&fontColor=ffffff&desc=Full-Stack%20Software%20Engineer%20%E2%80%A2%20Laravel%20%26%20JavaScript&descSize=16&descAlignY=72&fontAlignY=40" width="100%" alt="Ebenezer Ogidiolu" />
+<img src="./profile/banner.svg" width="100%" alt="Ebenezer Ogidiolu, Full-Stack Software Engineer" />
 
 <p align="center">
   <a href="https://ebendev.xyz"><img src="https://img.shields.io/badge/ebendev.xyz-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
