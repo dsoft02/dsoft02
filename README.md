@@ -30,12 +30,14 @@ I'm Ebenezer, a full-stack software engineer from Lagos, Nigeria. I build secure
 ### 🔥 My Stats
 
 <p align="center">
-  <img height="180" src="./profile/stats.svg" alt="GitHub stats" />
-  <img height="180" src="./profile/top-langs.svg" alt="Top languages" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=dsoft02&show_icons=true&include_all_commits=true&theme=dracula" alt="GitHub stats" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=dsoft02&layout=compact&langs_count=5&card_width=320&theme=dracula" alt="Top languages" />
   <img height="180" src="https://streak-stats.demolab.com?user=dsoft02&theme=dark&border_radius=5" alt="GitHub streak" />
 </p>
 
+<!-- Snake hidden until GitHub Actions can run (account billing lock)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dsoft02/dsoft02/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/dsoft02/dsoft02/output/github-snake.svg" width="100%" alt="Snake eating my contribution graph" />
 </picture>
+-->
