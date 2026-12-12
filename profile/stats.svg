@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ebenezer Ogidiolu&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 5, Total Commits  : 5262, Total PRs: 923, Total Issues: 1, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 5, Total Commits  : 5281, Total PRs: 932, Total Issues: 1, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 112.58281193512634;
+        stroke-dashoffset: 112.5685094254365;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >923</text>
+      >932</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
